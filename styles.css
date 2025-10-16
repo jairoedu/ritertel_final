@@ -1,0 +1,512 @@
+styles.css  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ==========================
+   BARRA SUPERIOR
+========================== */
+.top-bar {
+  background:  #0abde3;
+  color: #fff;
+  text-align: center;
+  padding: 5px 0;
+  font-size: 14px;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+.main-nav {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+.main-nav ul {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  padding: 10px 0;
+}
+.main-nav li {
+  margin: 0 15px;
+}
+.main-nav a {
+  color:  #0abde3;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 16px;
+}
+.main-nav a:hover {
+  text-decoration: underline;
+}
+.logo-nav img {
+  height: 100px;
+}
+
+/* ==========================
+   CARRUSEL
+========================== */
+.carousel {
+  position: relative;
+  max-width: 100%;
+  height: 90vh;
+  overflow: hidden;
+}
+
+.slides {
+  display: none;
+  position: relative;
+  height: 100%;
+}
+
+.slides img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* overlay oscuro */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+}
+
+.carousel-text h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+.carousel-text p {
+  font-size: 1.5em;
+}
+
+/* Efecto de desvanecido */
+.fade {
+  animation: fadeEffect 2s;
+}
+@keyframes fadeEffect {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+/* ==========================
+   SECCIÓN CONTACTO
+========================== */
+.section.contacto {
+   font-family: 'Poppins', sans-serif;
+  padding: 50px 20px;
+  background: #fff;
+}
+
+.section.contacto h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color:  #0abde3;
+}
+
+.contacto-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.info-contacto h2,
+.formulario-contacto h2 {
+  margin-bottom: 15px;
+}
+
+.info-contacto p {
+  margin-bottom: 10px;
+}
+
+.mapa {
+  margin-top: 20px;
+}
+
+/* ==== FORMULARIO DE CONTACTO ==== */
+.formulario-contacto {
+   font-family: 'Poppins', sans-serif;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(10px);
+}
+
+.formulario-contacto h2 {
+  color: #007bff; /* Azul principal */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.formulario label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #ffffff;
+}
+
+.formulario input,
+.formulario textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 2px solid #007bff;
+  border-radius: 8px;
+  background-color: #fffefe;
+  color: #111010;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+  border-color: #33aaff;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.6);
+  outline: none;
+}
+
+.btn-enviar {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-enviar:hover {
+  background-color: #33aaff;
+  box-shadow: 0 0 10px rgba(51, 170, 255, 0.6);
+  transform: scale(1.03);
+}
+
+
+/* ==========================
+   REDES SOCIALES
+========================== */
+.social-footer {
+  margin-top: 20px;
+  text-align: center;
+}
+.social-footer a img {
+  width: 35px;
+  margin: 0 10px;
+}
+
+/* WhatsApp flotante */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  z-index: 1000;
+}
+.whatsapp-float img {
+  width: 100%;
+  height: 100%;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+footer {
+  background:  #0abde3;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+@media (max-width: 768px) {
+  .contacto-grid {
+    grid-template-columns: 1fr;
+  }
+  .carousel-text h1 {
+    font-size: 2em;
+  }
+  .carousel-text p {
+    font-size: 1.2em;
+  }
+}
+/* ====== QUIÉNES SOMOS ====== */
+.quienes {
+  padding: 60px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.tarjeta-quienes {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0abde3, #48dbfb);
+  color: #fff;
+  padding: 35px;
+  border-radius: 15px;
+  margin-bottom: 50px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.tarjeta-quienes h1 {
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+}
+
+.tarjeta-quienes p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+/* Grid */
+.quienes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* Contenedor padre donde están las imágenes del equipo */
+.contenedor-equipo {
+  display: flex;
+  flex-direction: column; /* 🔹 apila las imágenes verticalmente */
+  align-items: center;    /* 🔹 centra las imágenes horizontalmente */
+  gap: 2rem;              /* 🔹 separa un poco entre una y otra */
+}
+
+/* Ajuste de cada bloque de imagen */
+.imagen-equipo img {
+  width: 80%;             /* 🔹 puedes aumentar o reducir el tamaño */
+  max-width: 700px;       /* 🔹 tamaño máximo para pantallas grandes */
+  border-radius: 20px;    /* 🔹 bordes suaves */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.imagen-equipo img:hover {
+  transform: scale(1.03); /* 🔹 efecto suave al pasar el mouse */
+}
+
+
+.porque-escogernos {
+  flex: 1;
+  text-align: left;
+}
+
+.porque-escogernos h2 {
+  margin-bottom: 20px;
+  color: #0abde3;
+}
+
+.porque-escogernos ul {
+  list-style: none;
+  padding: 0;
+}
+
+.porque-escogernos li {
+  font-size: 1.2rem;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  color: #333;
+  transition: transform 0.3s;
+}
+
+.porque-escogernos li:hover {
+  transform: translateX(8px);
+  color: #0abde3;
+}
+
+.porque-escogernos i {
+  font-size: 1.6rem;
+  color: #0abde3;
+  margin-right: 12px;
+}
+
+/* ====== MISIÓN Y VISIÓN ====== */
+.mision-vision {
+  font-family: 'Poppins', sans-serif;
+  padding: 60px 20px;
+  background: #f7f7f7;
+}
+
+.mv-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  text-align: center;
+}
+
+.mision, .vision {
+  color: #fffdfd;
+  flex: 1;
+  background: #0abde3;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(255, 253, 253, 0.932);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.mision:hover, .vision:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgb(238, 236, 236);
+}
+
+.icon-mv {
+  font-size: 2.5rem;
+  color: #f4f5f5;
+  margin-bottom: 15px;
+}
+
+/* ====== ANIMACIONES ====== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 1.2s ease forwards;
+}
+
+.slide-left {
+  animation: slideLeft 1.2s ease forwards;
+}
+
+.slide-right {
+  animation: slideRight 1.2s ease forwards;
+}
+
+@keyframes slideLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .quienes-grid {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .porque-escogernos {
+    text-align: center;
+  }
+
+  .porque-escogernos li {
+    justify-content: center;
+  }
+
+  .mv-grid {
+    flex-direction: column;
+  }
+}
+/* ===== Justificar todo el texto ===== */
+p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+/* ==== FORMULARIO DE CONTACTO (ETIQUETAS FLOTANTES) ==== */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.campo {
+  position: relative;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 14px 10px;
+  border: 2px solid #0abde3;
+  border-radius: 8px;
+  background: transparent;
+  color: #000; /* texto visible */
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Label flotante */
+.campo label {
+  position: absolute;
+  left: 12px;
+  top: 14px;
+  color: #555;
+  background: #f4f4f4; /* igual que el fondo */
+  padding: 0 6px;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+/* Animación de flotación */
+.campo input:focus + label,
+.campo input:not(:placeholder-shown) + label,
+.campo textarea:focus + label,
+.campo textarea:not(:placeholder-shown) + label {
+  top: -10px;
+  left: 10px;
+  color: #0abde3;
+  font-size: 13px;
+}
+
+/* Efecto visual al enfocar */
+.campo input:focus,
+.campo textarea:focus {
+  border-color: #0abde3;
+  box-shadow: 0 0 10px rgba(10, 189, 227, 0.4);
+}
+
+/* Botón de enviar */
+.btn-enviar {
+  padding: 12px;
+  font-size: 17px;
+  background: linear-gradient(90deg, #0abde3, #33cfff);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-enviar:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px rgba(10, 189, 227, 0.7);
+}

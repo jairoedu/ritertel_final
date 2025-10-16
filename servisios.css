@@ -1,0 +1,253 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+  color: #333;
+  text-align: justify;
+}
+/* Servicios globales (iconos) */
+.servicios-globales {
+  text-align: center;
+  padding: 48px 20px 20px;
+  background: linear-gradient(180deg,#eaf8ff,#ffffff);
+}
+.servicios-globales h1 {
+  margin: 0 0 18px;
+  color: #0abde3;
+  font-size: 2rem;
+}
+.iconos-globales {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.icono {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 6px 14px rgba(3,102,150,0.06);
+  transition: transform .22s, box-shadow .22s;
+}
+.icono i { color: #0abde3; font-size: 20px; }
+.icono p { margin: 0; color: #0abde3; font-weight: 700; }
+.icono:hover { transform: translateY(-6px); box-shadow: 0 12px 22px rgba(3,102,150,0.12); }
+
+
+
+/* NAV */
+.main-nav {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+.main-nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  padding: 10px 0;
+}
+.main-nav li {
+  margin: 0 15px;
+}
+.main-nav a {
+  color:  #0abde3;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 16px;
+}
+.main-nav a:hover {
+  text-decoration: underline;
+}
+.logo-nav img {
+  height: 100px;
+}
+
+
+/* SERVICIOS GLOBALES */
+.servicios-globales {
+  text-align: center;
+  padding: 40px 10px;
+  background: #fff;
+}
+.iconos-globales {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.icono {
+  text-align: center;
+  width: 120px;
+}
+.icono i {
+  font-size: 2.5em;
+  color: #0abde3;
+  margin-bottom: 10px;
+}
+
+/* TARJETAS */
+.tarjetas-servicios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 30px;
+}
+
+.tarjeta {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+.tarjeta:hover {
+  transform: translateY(-5px);
+}
+
+/* CARRUSEL DENTRO DE TARJETAS */
+.card-carousel {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+.card-carousel img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.card-carousel img.active {
+  opacity: 1;
+}
+
+/* TITULOS */
+.card-title {
+  font-size: 1.2em;
+  color: #0b1a2e;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* BOTONES */
+.subservicios {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 15px;
+}
+.sub-btn {
+  border: none;
+  background: #0abde3;
+  color: #fff;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.sub-btn:hover {
+  background: #0abde3;
+}
+
+/* === Modal con imagen y botón mejorado === */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  position: relative;
+  background-color: #fff;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  overflow: hidden;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.modal-content h3 {
+  margin: 15px 0 10px;
+  font-size: 1.4rem;
+  color: #0abde3;
+}
+
+.modal-content p {
+  margin: 0 20px 20px;
+  text-align: justify;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Botón X mejorado */
+.close {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  color: #fff;
+  background-color: #0abde3;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 50%;
+  padding: 4px 9px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.close:hover {
+  background-color: #0abde3;
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* FOOTER */
+footer {
+  background:#0abde3;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  z-index: 1000;
+}
+.whatsapp-float img {
+  width: 100%;
+  height: 100%;
+}
+p {
+  text-align: justify;
+  text-justify: inter-word;
+}

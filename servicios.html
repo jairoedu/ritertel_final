@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link rel="icon" type="logo.png.png" href="logo.png.png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Servicios - RITERTEL S.A.S</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="servisios.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">INICIO</a></li>
+      <li><a href="quienes.html">QUIENES SOMOS</a></li>
+      <li><a href="servicios.html">SERVICIOS</a></li>
+      <li class="logo-nav"><a href="index.html"><img src="logo-removebg-preview.jpg" alt="Logo Empresa"></a></li>
+      <li><a href="proyectos.html">PROYECTOS</a></li>
+      <li><a href="marcas.html">MARCAS</a></li>
+    </ul>
+  </nav>
+
+  <!-- SECCIÓN: Servicios Globales -->
+  <section class="servicios-globales">
+    <h1>Servicios Integrales</h1>
+    <div class="iconos-globales">
+      <div class="icono"><i class="fa-solid fa-briefcase"></i><p>Consultoría</p></div>
+      <div class="icono"><i class="fa-solid fa-comments"></i><p>Asesoría</p></div>
+      <div class="icono"><i class="fa-solid fa-pencil-ruler"></i><p>Diseño</p></div>
+      <div class="icono"><i class="fa-solid fa-screwdriver-wrench"></i><p>Instalación</p></div>
+      <div class="icono"><i class="fa-solid fa-gears"></i><p>Mantenimiento</p></div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: Tarjetas -->
+  <main class="tarjetas-servicios">
+
+    <!-- Seguridad Electrónica -->
+    <article class="tarjeta">
+      <div class="card-carousel">
+        <img src="sistema cctv.webp" alt="Cámaras de Seguridad" class="active">
+        <img src="sistema de acceso.webp" alt="Control de Acceso">
+        <img src="sistema de insendios.webp" alt="Sistema de Incendios">
+        <img src="sistema de alarmas .webp" alt="Sistema de Alarmas">
+      </div>
+      <h3 class="card-title">Seguridad Electrónica</h3>
+      <div class="subservicios">
+        <button class="sub-btn" data-service="vigilancia">Video Vigilancia</button>
+        <button class="sub-btn" data-service="acceso">Sistema de Acceso</button>
+        <button class="sub-btn" data-service="incendios">Sistema de Incendios</button>
+        <button class="sub-btn" data-service="alarmas">Intrusion de Alarma</button>
+      </div>
+    </article>
+
+    <!-- Sistemas Eléctricos -->
+   <article class="tarjeta">
+  <div class="card-carousel">
+    <img src="instalaciones electricas.webp" alt="instalaciones electricas" class="active">
+    <img src="pararrayos.webp" alt="pararrayos">
+  </div>
+  <h3 class="card-title">Sistemas Eléctricos</h3>
+  <div class="subservicios">
+    <button class="sub-btn" data-service="proyectos">Proyectos</button>
+  </div>
+</article>
+
+
+    <!-- Aires Acondicionados -->
+    <article class="tarjeta">
+      <div class="card-carousel">
+        <img src="aires acondicionados.webp" alt="Instalación" class="active">
+        <img src="cuartos frios.webp" alt="cuartos frios">
+      </div>
+      <h3 class="card-title">Sistemas de Refrigeracion</h3>
+      <div class="subservicios">
+        <button class="sub-btn" data-service="refrigeracion">Proyectos</button>
+      </div>
+    </article>
+
+    <!-- Networking -->
+    <article class="tarjeta">
+      <div class="card-carousel">
+        <img src="networkin1.jpg" alt="Redes" class="active">
+        <img src="networkin2.jpg" alt="Fibra Óptica">
+      </div>
+      <h3 class="card-title">Networking</h3>
+      <div class="subservicios">
+        <button class="sub-btn" data-service="networking">Proyectos</button>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Modal de información -->
+<div id="infoModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <img id="modal-img" src="" alt="Imagen del servicio" class="modal-img">
+    <h3 id="modal-title"></h3>
+    <p id="modal-text"></p>
+  </div>
+</div>
+
+
+
+  <a href="https://wa.me/593990273685" class="whatsapp-float" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+  <footer>
+    <p>&copy; 2025 RITERTEL S.A.S. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="servisios.js"></script>
+</body>
+</html>
